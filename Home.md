@@ -3,3 +3,5 @@ Welcome to the ACT U.S. Congressional Guide - an open-source project to provide 
 This wiki is the main source of documentation for **developers** working with (or contributing to) the ACT Congressional Guide project.
 
 # Quick Navigation
+## About the ACT U.S. Congressional Guide
+Why we built it and what it does
