@@ -14,8 +14,8 @@ The information of each candidate/congress member is organized in a "Card". A ca
 * Note section (information provide by us, optional)
 * Supported Taiwan bill (optional)
 * Questionnaire (required)
-** If the candidate hasn't answered the questionnaire, users can ask the candidate to answer the questionnaire through Twitter or email
-** If the candidate has answered the questionnaire, show the response and allow users to share it through Twitter or Facebook
-When election is over, replace the word candidate with Senator and Representative.
+* If the candidate hasn't answered the questionnaire, users can ask the candidate to answer the questionnaire through Twitter or email
+* If the candidate has answered the questionnaire, show the response and allow users to share it through Twitter or Facebook
+* When election is over, replace the word candidate with Senator and Representative.
 
 [[images/CandidateList.png]]
