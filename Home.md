@@ -4,4 +4,4 @@ This wiki is the main source of documentation for **developers** working with (o
 
 # Quick Navigation
 ## About the ACT U.S. Congressional Guide
-Why we built it and what it does
+[Why we built it and what it does](https://github.com/ACTtaiwan/CongressionalGuide/wiki/About-the-ACT-U.S.-Congressional-Guide)
