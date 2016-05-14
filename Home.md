@@ -5,3 +5,7 @@ This wiki is the main source of documentation for **developers** working with (o
 # Quick Navigation
 ## About the ACT U.S. Congressional Guide
 [Why we built it and what it does](https://github.com/ACTtaiwan/CongressionalGuide/wiki/About-the-ACT-U.S.-Congressional-Guide)
+## Technical Documentation
+[Backend information](https://github.com/ACTtaiwan/CongressionalGuide/wiki/Backend-Details)
+[UX Mockups]https://github.com/ACTtaiwan/CongressionalGuide/wiki/UX-Mockups
+[Old Version Links & Information](https://github.com/ACTtaiwan/CongressionalGuide/wiki/Old-Version-Links-&-Information)
