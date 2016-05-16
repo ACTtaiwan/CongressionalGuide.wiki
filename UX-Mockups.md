@@ -18,5 +18,5 @@ The information of each candidate/congress member is organized in a "Card". A ca
 * If the candidate has answered the questionnaire, show the response and allow users to share it through Twitter or Facebook
 * When election is over, replace the word candidate with Senator and Representative.
 
-The mockups below show the candidate/congress member page for election time(1st) and non-election time(2nd). The words need to be changed/replaced are marked in red. 
+The mockups below show the candidate/congress member page for election time (1st) and non-election time (2nd). The words need to be replaced are marked in red. 
 [[images/CandidateList.png]]
